@@ -1,6 +1,24 @@
 # 🎯 Bamboozle World Cup 2026 — AI-Powered Prediction Strategy
 
-**Using prediction markets, expected value analysis, and iterative AI collaboration to gain an edge in a last-man-standing World Cup prediction game.**
+**Using prediction markets, expected value analysis, and collaboration with AI agents via Google Antigravity CLI to gain an edge in a last-man-standing World Cup prediction game.**
+
+## Learnings
+
+Working with AI agents on this did considerably reduce development time, however it was not without its own frustrations. The agents would continually try to explore files outside of the project, despite contrary instruction, and occasionally get stuck in loops executing redundant commands.
+
+Some aspects were far simpler to do manually than to automate. E.g. Given the strong anti-scraping protection of sites like Polymarket, the collection of results after each gameweek was far more easily done via a user initiated browser session, then handing over control to gemini in Chrome. 
+
+This project is a case study in **AI-enabled product thinking**:
+
+1. **Problem decomposition** — Broke a fuzzy social game into a quantitative optimisation problem with clear inputs (odds), constraints (no repeat picks), and an objective function (maximise EV).
+
+2. **Iterative refinement** — Evolved through three distinct data sources (bookmaker odds → Elo ratings → prediction markets) as each prior approach hit limitations, converging on the highest-signal input.
+
+3. **Effective AI collaboration** — Used AI as a force multiplier for tasks I directed but didn't want to hand-code: reverse-engineering obfuscated JavaScript, building Bradley-Terry probability models, and generating match-by-match EV tables. Each prompt was scoped to a specific analytical question.
+
+4. **Data pipeline thinking** — Built a repeatable workflow: collect odds → normalise → merge with game tiers → calculate EV → rank picks. By Gameweek 3, refreshing the analysis for a new set of fixtures took minutes, not hours.
+
+5. **Strategic reasoning under constraints** — The "no repeat picks" rule transforms this from 18 independent decisions into a constrained optimisation problem. Looking ahead to preserve high-EV options for future matchdays is a form of multi-period portfolio planning.
 
 ---
 
@@ -76,6 +94,10 @@ The AI produced [`calculate_ev_june24.py`](calculate_ev_june24.py) with matchday
 4. Rely on market odds, not personal judgement — the crowd is smarter than any individual model
 ```
 
+## The Result
+
+Unfortunately, I did not perform particularly well in this competition. I believe that this is due to the near-random and low match count nature of tournament football which make the prediction of specific match results very difficult. E.g., how could you haved predicted Cape Verde would draw with Spain, or that Paraguay would knock out Germany. If I had the time, a thorough analysis of my predictions, including a retrospective comparison to predictions based on FIFA rankings, Kalshi, and other market maker odds as data sources would be interesting. 
+
 ---
 
 ## Project Structure
@@ -101,22 +123,6 @@ boozle/
 ├── calculate_ev_june24.py          # EV model — Gameweek 3
 └── host_performance_comparison.png # Host advantage visualisation
 ```
-
----
-
-## What This Demonstrates
-
-This project is a case study in **AI-enabled product thinking**:
-
-1. **Problem decomposition** — Broke a fuzzy social game into a quantitative optimisation problem with clear inputs (odds), constraints (no repeat picks), and an objective function (maximise EV).
-
-2. **Iterative refinement** — Evolved through three distinct data sources (bookmaker odds → Elo ratings → prediction markets) as each prior approach hit limitations, converging on the highest-signal input.
-
-3. **Effective AI collaboration** — Used AI as a force multiplier for tasks I directed but didn't want to hand-code: reverse-engineering obfuscated JavaScript, building Bradley-Terry probability models, and generating match-by-match EV tables. Each prompt was scoped to a specific analytical question.
-
-4. **Data pipeline thinking** — Built a repeatable workflow: collect odds → normalise → merge with game tiers → calculate EV → rank picks. By Gameweek 3, refreshing the analysis for a new set of fixtures took minutes, not hours.
-
-5. **Strategic reasoning under constraints** — The "no repeat picks" rule transforms this from 18 independent decisions into a constrained optimisation problem. Looking ahead to preserve high-EV options for future matchdays is a form of multi-period portfolio planning.
 
 ---
 
