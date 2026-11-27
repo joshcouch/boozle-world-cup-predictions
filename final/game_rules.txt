@@ -1,0 +1,47 @@
+Game Rules
+Bamboozle World Cup is back and bigger than ever, where as always, winner takes all in our 'last-man-standing' game of skill and strategy! Click on the 'Group Stage' and 'Knock-out' tabs to read the game rules.
+
+Group Stage
+Knock-out
+In the Group Stages of the World Cup your objective will be to score as many points as possible to climb up the league table. Your final position in the league will determine the amount of lives you get to play with in the knock-out rounds. As with the last edition of Bamboozle World Cup, you will need to select:
+
+1 team per Matchday you think will win. There are 18 Matchdays in total. You don't have to do these all at once; you can do your first 6 and then wait to see how they play out before making your second 6, and again wait, review and making choices for your third 6.
+You cannot pick the same team twice within the Group Stages. This does not apply to the knock-out rounds.
+The additional factor to consider is the amount of points you can score per team pick in the Group Stage. We have introduced 3 tiers of fixtures:
+
+'Heavy Faves', where there is one team who is a clear favourite to win against an 'Underdog'
+'Likely', where there is one team who is a favourite to win against an 'Underdog'
+'Contested', where both teams are relatively closely matched.
+Each of your selections will score a different amount of points for you in the league table depending on whether your team wins or loses.
+
+'Heavy Faves' = +1 point for a win, +0 for a loss (steady bet)
+'Likely' = +2 points for a win, -1 for a loss (moderate risk/reward)
+'Contested' = +3 points for a win, -1 for a loss (high risk/reward)
+'Underdog' = +5 points for a win, -1 for a loss (explosive risk/reward)
+Once you have made your selections you must confirm them by hitting the 'Lock-in' button before the submission deadline at 8pm BST on 10th June.
+
+⚠️ Important
+
+You don't have to make all your group stage selections by 10th June, just the first Gameweek. You will be unlocked to make Gameweek 2 and 3 selections (if you like) on the 18th June and 24th June for short windows.
+
+The League
+Lives will be awarded to those who place in the top 27 positions in the league table. These lives will be for use in the 'Knock Out' rounds.
+
+League positions and Lives:
+
+🥇 1st to 4th
+8 lives
+🥈 5th to 12th
+7 lives
+🥉 13th to 22nd
+6 lives
+23rd to 27th
+5 lives
+28th and below
+Eliminated
+
+Tiebreaker Logic
+If two or more players are tied at a cut-off boundary, ties are resolved in this order:
+
+1. Player with the higher sum of Contested and Underdog winning selections across the group stage takes the higher position.
+2. If still tied, both players receive the higher tier and position in the league (e.g. both get 6 lives rather than one getting 5).

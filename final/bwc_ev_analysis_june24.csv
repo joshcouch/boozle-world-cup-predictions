@@ -1,0 +1,25 @@
+Matchday,Match,Tier,Favored,Underdog,Prob_Fav,Prob_Und,Prob_Draw,EV_Favored,EV_Underdog
+13,Switzerland vs Canada,Contested,Switzerland,Canada,0.408,0.282,0.311,0.631,0.126
+13,Bosnia vs Qatar,Likely,Bosnia,Qatar,0.696,0.127,0.176,1.088,-0.235
+13,Czechia vs Mexico,Likely,Mexico,Czechia,0.5,0.255,0.245,0.5,0.529
+13,South Africa vs South Korea,Likely,South Korea,South Africa,0.578,0.176,0.245,0.735,0.059
+14,Scotland vs Brazil,Heavy Fave,Brazil,Scotland,0.718,0.107,0.175,0.718,-0.359
+14,Morocco vs Haiti,Heavy Fave,Morocco,Haiti,0.822,0.05,0.129,0.822,-0.703
+14,Turkey vs United States,Contested,United States,Turkey,0.505,0.267,0.228,1.02,0.069
+14,Paraguay vs Australia,Contested,Australia,Paraguay,0.235,0.333,0.431,-0.059,0.333
+15,Ecuador vs Germany,Likely,Germany,Ecuador,0.525,0.248,0.228,0.574,0.485
+15,Curacao vs Ivory Coast,Heavy Fave,Ivory Coast,Curacao,0.824,0.059,0.118,0.824,-0.647
+15,Tunisia vs Netherlands,Likely,Netherlands,Tunisia,0.865,0.036,0.098,1.596,-0.782
+15,Japan vs Sweden,Contested,Japan,Sweden,0.515,0.218,0.267,1.059,-0.129
+16,Uruguay vs Spain,Contested,Spain,Uruguay,0.644,0.129,0.228,1.574,-0.485
+16,Cape Verde vs Saudi Arabia,Contested,Saudi Arabia,Cape Verde,0.327,0.396,0.277,0.307,0.584
+16,New Zealand vs Belgium,Heavy Fave,Belgium,New Zealand,0.804,0.069,0.127,0.804,-0.588
+16,Egypt vs Iran,Contested,Iran,Egypt,0.245,0.392,0.363,-0.02,0.569
+17,Norway vs France,Likely,France,Norway,0.578,0.216,0.206,0.735,0.294
+17,Senegal vs Iraq,Likely,Senegal,Iraq,0.782,0.069,0.149,1.347,-0.584
+17,Jordan vs Argentina,Heavy Fave,Argentina,Jordan,0.826,0.055,0.119,0.826,-0.672
+17,Algeria vs Austria,Contested,Austria,Algeria,0.333,0.245,0.422,0.333,-0.02
+18,Panama vs England,Heavy Fave,England,Panama,0.824,0.059,0.118,0.824,-0.647
+18,Croatia vs Ghana,Likely,Croatia,Ghana,0.549,0.167,0.284,0.647,0.0
+18,Colombia vs Portugal,Contested,Portugal,Colombia,0.51,0.245,0.245,1.039,-0.02
+18,DR Congo vs Uzbekistan,Contested,DR Congo,Uzbekistan,0.529,0.235,0.235,1.118,-0.059

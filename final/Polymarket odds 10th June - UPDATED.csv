@@ -1,0 +1,73 @@
+Date,Time (BST),Team 1,Win Odds,Draw Odds,Team 2,Win Odds.1,Unnamed: 7,Unnamed: 8,match,tier,favored,underdog,favored h/a,Home EV,Away EV
+"Thu, June 11",03:00,Korea Republic,37%,32%,Czechia,33%,,,South Korea vs Czechia,Contested,South Korea,Czechia,True,0.451,0.294
+"Thu, June 11",20:00,Mexico,70%,21%,South Africa,11%,,,Mexico vs South Africa,Heavy Fave,Mexico,South Africa,True,0.686,-0.353
+"Fri, June 12",20:00,Canada,54%,27%,Bosnia-Herzegovina,21%,,,Canada vs Bosnia,Contested,Canada,Bosnia,True,1.118,-0.176
+"Fri, June 12",02:00,United States,50%,29%,Paraguay,23%,,,United States vs Paraguay,Likely,United States,Paraguay,False,0.471,0.353
+"Sat, June 13",23:00,Brazil,59%,25%,Morocco,18%,,,Brazil vs Morocco,Contested,Brazil,Morocco,True,1.314,-0.294
+"Sat, June 13",02:00,Haiti,16%,23%,Scotland,63%,,,Haiti vs Scotland,Likely,Scotland,Haiti,False,-0.059,0.853
+"Sat, June 13",20:00,Qatar,7%,14%,Switzerland,81%,,,Qatar vs Switzerland,Likely,Switzerland,Qatar,False,-0.588,1.382
+"Sun, June 14",05:00,Australia,18%,26%,Türkiye,57%,,,Australia vs Turkey,Likely,Turkey,Australia,False,0.069,0.693
+"Sun, June 14",00:00,Côte D'Ivoire,27%,34%,Ecuador,40%,,,Ivory Coast vs Ecuador,Contested,Ecuador,Ivory Coast,False,0.069,0.584
+"Sun, June 14",18:00,Germany,94%,4%,Curaçao,2%,,,Germany vs Curacao,Heavy Fave,Germany,Curacao,True,0.94,-0.88
+"Sun, June 14",21:00,Netherlands,47%,27%,Japan,27%,,,Netherlands vs Japan,Contested,Netherlands,Japan,False,0.861,0.069
+"Sun, June 14",03:00,Sweden,51%,29%,Tunisia,22%,,,Sweden vs Tunisia,Contested,Sweden,Tunisia,True,1.0,-0.137
+"Mon, June 15",20:00,Belgium,59%,25%,Egypt,18%,,,Belgium vs Egypt,Likely,Belgium,Egypt,True,0.735,0.059
+"Mon, June 15",02:00,IR Iran,52%,29%,New Zealand,21%,,,Iran vs New Zealand,Likely,Iran,New Zealand,True,0.529,0.235
+"Mon, June 15",23:00,Saudi Arabia,12%,22%,Uruguay,68%,,,Saudi Arabia vs Uruguay,Likely,Uruguay,Saudi Arabia,False,-0.294,1.0
+"Mon, June 15",17:00,Spain,91%,7%,Cabo Verde,3%,,,Spain vs Cape Verde,Heavy Fave,Spain,Cape Verde,True,0.901,-0.822
+"Tue, June 16",02:00,Argentina,70%,21%,Algeria,11%,,,Argentina vs Algeria,Likely,Argentina,Algeria,True,1.059,-0.353
+"Tue, June 16",20:00,France,67%,22%,Senegal,13%,,,France vs Senegal,Likely,France,Senegal,True,0.971,-0.235
+"Tue, June 16",23:00,Iraq,6%,14%,Norway,82%,,,Iraq vs Norway,Likely,Norway,Iraq,False,-0.647,1.412
+"Wed, June 17",05:00,Austria,74%,17%,Jordan,10%,,,Austria vs Jordan,Likely,Austria,Jordan,False,1.198,-0.406
+"Wed, June 17",21:00,England,57%,26%,Croatia,19%,,,England vs Croatia,Contested,England,Croatia,True,1.235,-0.255
+"Wed, June 17",00:00,Ghana,47%,28%,Panama,27%,,,Ghana vs Panama,Contested,Panama,Ghana,False,0.843,0.059
+"Wed, June 17",18:00,Portugal,77%,17%,DR Congo,8%,,,Portugal vs DR Congo,Likely,Portugal,DR Congo,True,1.265,-0.529
+"Wed, June 17",03:00,Uzbekistan,11%,21%,Colombia,70%,,,Uzbekistan vs Colombia,Likely,Colombia,Uzbekistan,False,-0.353,1.059
+"Thu, June 18",23:00,Canada,75%,18%,Qatar,9%,,,Canada vs Qatar,Likely,Canada,Qatar,True,1.206,-0.471
+"Thu, June 18",17:00,Czechia,50%,29%,South Africa,23%,,,Czechia vs South Africa,Contested,Czechia,South Africa,True,0.961,-0.098
+"Thu, June 18",02:00,Mexico,54%,27%,Korea Republic,21%,,,Mexico vs South Korea,Contested,Mexico,South Korea,True,1.118,-0.176
+"Thu, June 18",20:00,Switzerland,61%,24%,Bosnia-Herzegovina,17%,,,Bosnia vs Switzerland,Likely,Switzerland,Bosnia,False,0.794,-0.0
+"Fri, June 19",01:30,Brazil,91%,7%,Haiti,4%,,,Brazil vs Haiti,Heavy Fave,Brazil,Haiti,True,0.892,-0.765
+"Fri, June 19",23:00,Scotland,23%,29%,Morocco,50%,,,Scotland vs Morocco,Likely,Morocco,Scotland,False,0.353,0.471
+"Fri, June 19",04:00,Türkiye,44%,31%,Paraguay,28%,,,Turkey vs Paraguay,Likely,Turkey,Paraguay,True,0.282,0.631
+"Fri, June 19",20:00,United States,56%,25%,Australia,22%,,,United States vs Australia,Contested,United States,Australia,False,1.175,-0.146
+"Sat, June 20",01:00,Ecuador,81%,14%,Curaçao,7%,,,Ecuador vs Curacao,Heavy Fave,Ecuador,Curacao,True,0.794,-0.588
+"Sat, June 20",21:00,Germany,63%,21%,Côte D'Ivoire,18%,,,Germany vs Ivory Coast,Likely,Germany,Ivory Coast,True,0.853,0.059
+"Sat, June 20",18:00,Netherlands,60%,24%,Sweden,18%,,,Netherlands vs Sweden,Likely,Netherlands,Sweden,False,0.765,0.059
+"Sun, June 21",20:00,Belgium,71%,20%,IR Iran,11%,,,Belgium vs Iran,Likely,Belgium,Iran,True,1.088,-0.353
+"Sun, June 21",02:00,New Zealand,20%,26%,Egypt,56%,,,New Zealand vs Belgium,Heavy Fave,Belgium,New Zealand,False,0.176,0.549
+"Sun, June 21",17:00,Spain,89%,9%,Saudi Arabia,4%,,,Spain vs Saudi Arabia,Heavy Fave,Spain,Saudi Arabia,True,0.873,-0.765
+"Sun, June 21",05:00,Tunisia,17%,27%,Japan,58%,,,Tunisia vs Japan,Likely,Japan,Tunisia,False,-0.0,0.706
+"Sun, June 21",23:00,Uruguay,69%,21%,Cabo Verde,12%,,,Uruguay vs Cape Verde,Heavy Fave,Uruguay,Cape Verde,True,0.676,-0.294
+"Mon, June 22",18:00,Argentina,60%,25%,Austria,17%,,,Argentina vs Austria,Likely,Argentina,Austria,True,0.765,-0.0
+"Mon, June 22",22:00,France,87%,11%,Iraq,4%,,,France vs Iraq,Heavy Fave,France,Iraq,True,0.853,-0.765
+"Mon, June 22",04:00,Jordan,14%,21%,Algeria,67%,,,Jordan vs Algeria,Likely,Algeria,Jordan,False,-0.176,0.971
+"Mon, June 22",01:00,Norway,45%,28%,Senegal,29%,,,Norway vs Senegal,Contested,Senegal,Norway,False,0.765,0.137
+"Tue, June 23",03:00,Colombia,67%,23%,DR Congo,12%,,,Colombia vs DR Congo,Likely,Colombia,DR Congo,True,0.971,-0.294
+"Tue, June 23",21:00,England,74%,17%,Ghana,11%,,,England vs Ghana,Heavy Fave,England,Ghana,True,0.725,-0.353
+"Tue, June 23",00:00,Panama,14%,24%,Croatia,63%,,,Panama vs Croatia,Likely,Croatia,Panama,False,-0.168,0.871
+"Tue, June 23",18:00,Portugal,79%,15%,Uzbekistan,8%,,,Portugal vs Uzbekistan,Heavy Fave,Portugal,Uzbekistan,True,0.775,-0.529
+"Wed, June 24",20:00,Bosnia-Herzegovina,62%,24%,Qatar,15%,,,Bosnia vs Qatar,Likely,Bosnia,Qatar,False,0.842,-0.109
+"Wed, June 24",02:00,Czechia,22%,28%,Mexico,54%,,,Czechia vs Mexico,Likely,Mexico,Czechia,False,0.269,0.558
+"Wed, June 24",23:00,Morocco,75%,18%,Haiti,10%,,,Morocco vs Haiti,Heavy Fave,Morocco,Haiti,True,0.728,-0.417
+"Wed, June 24",23:00,Scotland,17%,20%,Brazil,67%,,,Scotland vs Brazil,Heavy Fave,Brazil,Scotland,False,-0.019,0.644
+"Wed, June 24",02:00,South Africa,24%,30%,Korea Republic,50%,,,South Africa vs South Korea,Likely,South Korea,South Africa,False,0.385,0.442
+"Wed, June 24",20:00,Switzerland,46%,30%,Canada,28%,,,Switzerland vs Canada,Contested,Switzerland,Canada,True,0.769,0.077
+"Thu, June 25",21:00,Curaçao,8%,16%,Côte D'Ivoire,79%,,,Curacao vs Ivory Coast,Heavy Fave,Ivory Coast,Curacao,False,-0.534,0.767
+"Thu, June 25",21:00,Ecuador,21%,26%,Germany,57%,,,Ecuador vs Germany,Likely,Germany,Ecuador,False,0.212,0.644
+"Thu, June 25",00:00,Japan,48%,28%,Sweden,28%,,,Japan vs Sweden,Contested,Japan,Sweden,True,0.846,0.077
+"Thu, June 25",03:00,Paraguay,46%,31%,Australia,27%,,,Paraguay vs Australia,Contested,Australia,Paraguay,False,0.769,0.038
+"Thu, June 25",00:00,Tunisia,14%,23%,Netherlands,67%,,,Tunisia vs Netherlands,Likely,Netherlands,Tunisia,False,-0.192,0.933
+"Thu, June 25",03:00,Türkiye,38%,28%,United States,38%,,,Turkey vs United States,Contested,United States,Turkey,False,0.462,0.462
+"Fri, June 26",01:00,Cabo Verde,38%,29%,Saudi Arabia,36%,,,Cape Verde vs Saudi Arabia,Contested,Saudi Arabia,Cape Verde,False,0.476,0.398
+"Fri, June 26",04:00,Egypt,44%,31%,IR Iran,28%,,,Egypt vs Iran,Contested,Iran,Egypt,False,0.709,0.087
+"Fri, June 26",04:00,New Zealand,9%,16%,Belgium,77%,,,New Zealand vs Egypt,Likely,Egypt,New Zealand,False,-0.471,1.265
+"Fri, June 26",20:00,Norway,22%,26%,France,54%,,,Norway vs France,Likely,France,Norway,False,0.294,0.588
+"Fri, June 26",20:00,Senegal,70%,22%,Iraq,12%,,,Senegal vs Iraq,Likely,Senegal,Iraq,True,1.019,-0.308
+"Fri, June 26",01:00,Uruguay,18%,25%,Spain,61%,,,Uruguay vs Spain,Contested,Spain,Uruguay,False,-0.308,1.346
+"Sat, June 27",03:00,Algeria,27%,31%,Austria,45%,,,Algeria vs Austria,Contested,Austria,Algeria,False,0.049,0.748
+"Sat, June 27",00:30,Colombia,28%,29%,Portugal,47%,,,Colombia vs Portugal,Contested,Portugal,Colombia,False,0.077,0.808
+"Sat, June 27",22:00,Croatia,61%,26%,Ghana,17%,,,Croatia vs Ghana,Likely,Croatia,Ghana,True,0.76,-0.019
+"Sat, June 27",00:30,DR Congo,42%,29%,Uzbekistan,33%,,,DR Congo vs Uzbekistan,Contested,DR Congo,Uzbekistan,True,0.615,0.269
+"Sat, June 27",03:00,Jordan,7%,13%,Argentina,83%,,,Jordan vs Argentina,Heavy Fave,Argentina,Jordan,False,-0.592,0.806
+"Sat, June 27",22:00,Panama,10%,16%,England,76%,,,Panama vs England,Heavy Fave,England,Panama,False,-0.412,0.745

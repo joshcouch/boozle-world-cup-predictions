@@ -1,0 +1,73 @@
+Match,Tier,Favored,Underdog,Prob_Fav,Prob_Und,Prob_Draw,EV_Favored,EV_Underdog,EV_Diff (Underdog - Favored),Elo_Diff (Fav - Und)
+Mexico vs South Africa,Heavy Fave,Mexico,South Africa,0.826,0.148,0.026,0.826,-0.113,-0.94,299
+South Korea vs Czechia,Contested,South Korea,Czechia,0.491,0.306,0.203,0.964,0.225,-0.739,82
+Canada vs Bosnia,Contested,Canada,Bosnia,0.776,0.178,0.047,2.103,-0.289,-2.392,256
+Qatar vs Switzerland,Likely,Switzerland,Qatar,0.739,0.197,0.064,1.218,0.18,-1.038,230
+United States vs Paraguay,Likely,United States,Paraguay,0.78,0.176,0.045,1.339,0.053,-1.286,259
+Australia vs Turkey,Likely,Turkey,Australia,0.363,0.398,0.238,0.09,1.39,1.3,-16
+Brazil vs Morocco,Contested,Brazil,Morocco,0.595,0.261,0.144,1.38,0.045,-1.335,143
+Haiti vs Scotland,Likely,Scotland,Haiti,0.549,0.28,0.17,0.648,0.681,0.033,117
+Germany vs Curacao,Heavy Fave,Germany,Curacao,0.894,0.1,0.006,0.894,-0.402,-1.296,381
+Netherlands vs Japan,Contested,Netherlands,Japan,0.621,0.25,0.129,1.485,0.001,-1.484,158
+Ivory Coast vs Ecuador,Contested,Ecuador,Ivory Coast,0.507,0.299,0.194,1.029,0.195,-0.834,92
+Sweden vs Tunisia,Contested,Sweden,Tunisia,0.398,0.363,0.238,0.593,0.453,-0.14,16
+Spain vs Cape Verde,Heavy Fave,Spain,Cape Verde,0.934,0.065,0.001,0.934,-0.612,-1.546,464
+Belgium vs Egypt,Likely,Belgium,Egypt,0.786,0.172,0.042,1.358,0.032,-1.326,264
+Saudi Arabia vs Uruguay,Likely,Uruguay,Saudi Arabia,0.864,0.123,0.014,1.591,-0.264,-1.855,339
+Iran vs New Zealand,Likely,Iran,New Zealand,0.755,0.189,0.056,1.266,0.132,-1.134,241
+France vs Senegal,Likely,France,Senegal,0.802,0.163,0.035,1.406,-0.023,-1.429,277
+Iraq vs Norway,Likely,Norway,Iraq,0.563,0.274,0.162,0.69,0.646,-0.044,125
+Argentina vs Algeria,Likely,Argentina,Algeria,0.926,0.072,0.002,1.778,-0.566,-2.344,443
+Austria vs Jordan,Likely,Austria,Jordan,0.297,0.51,0.192,-0.109,2.063,2.171,-94
+Portugal vs DR Congo,Likely,Portugal,DR Congo,0.881,0.11,0.009,1.644,-0.342,-1.986,362
+England vs Croatia,Contested,England,Croatia,0.486,0.309,0.205,0.945,0.234,-0.711,79
+Ghana vs Panama,Contested,Panama,Ghana,0.525,0.29,0.184,1.102,0.162,-0.94,103
+Uzbekistan vs Colombia,Likely,Colombia,Uzbekistan,0.884,0.108,0.008,1.652,-0.355,-2.007,366
+Czechia vs South Africa,Contested,Czechia,South Africa,0.483,0.31,0.207,0.932,0.24,-0.692,77
+Bosnia vs Switzerland,Likely,Switzerland,Bosnia,0.796,0.166,0.038,1.388,-0.002,-1.39,272
+Canada vs Qatar,Likely,Canada,Qatar,0.715,0.209,0.076,1.145,0.252,-0.893,214
+Mexico vs South Korea,Contested,Mexico,South Korea,0.59,0.263,0.147,1.358,0.053,-1.305,140
+United States vs Australia,Contested,United States,Australia,0.637,0.244,0.12,1.548,-0.026,-1.574,167
+Scotland vs Morocco,Likely,Morocco,Scotland,0.681,0.224,0.095,1.043,0.346,-0.698,193
+Brazil vs Haiti,Heavy Fave,Brazil,Haiti,0.93,0.069,0.001,0.93,-0.589,-1.519,453
+Turkey vs Paraguay,Likely,Turkey,Paraguay,0.481,0.311,0.208,0.444,0.865,0.421,76
+Germany vs Ivory Coast,Likely,Germany,Ivory Coast,0.759,0.186,0.054,1.278,0.118,-1.16,244
+Netherlands vs Sweden,Likely,Netherlands,Sweden,0.829,0.146,0.025,1.486,-0.121,-1.607,301
+Ecuador vs Curacao,Heavy Fave,Ecuador,Curacao,0.738,0.197,0.065,0.738,0.185,-0.553,229
+Tunisia vs Japan,Likely,Japan,Tunisia,0.623,0.249,0.128,0.869,0.497,-0.372,159
+Spain vs Saudi Arabia,Heavy Fave,Spain,Saudi Arabia,0.921,0.077,0.002,0.921,-0.538,-1.459,431
+Belgium vs Iran,Likely,Belgium,Iran,0.683,0.224,0.094,1.048,0.341,-0.707,194
+Uruguay vs Cape Verde,Heavy Fave,Uruguay,Cape Verde,0.888,0.104,0.008,0.888,-0.374,-1.262,372
+New Zealand vs Egypt,Likely,Egypt,New Zealand,0.644,0.241,0.116,0.932,0.444,-0.488,171
+Argentina vs Austria,Likely,Argentina,Austria,0.976,0.024,0.0,1.927,-0.854,-2.781,641
+France vs Iraq,Heavy Fave,France,Iraq,0.95,0.049,0.0,0.95,-0.704,-1.655,514
+Norway vs Senegal,Contested,Senegal,Norway,0.541,0.284,0.175,1.163,0.135,-1.028,112
+Jordan vs Algeria,Likely,Algeria,Jordan,0.527,0.29,0.183,0.581,0.738,0.157,104
+Portugal vs Uzbekistan,Heavy Fave,Portugal,Uzbekistan,0.908,0.088,0.004,0.908,-0.473,-1.382,406
+England vs Ghana,Heavy Fave,England,Ghana,0.922,0.076,0.002,0.922,-0.543,-1.464,433
+Panama vs Croatia,Likely,Croatia,Panama,0.769,0.181,0.05,1.307,0.088,-1.219,251
+Colombia vs DR Congo,Likely,Colombia,DR Congo,0.849,0.133,0.018,1.547,-0.202,-1.749,322
+Switzerland vs Canada,Contested,Switzerland,Canada,0.398,0.363,0.238,0.593,0.453,-0.14,16
+Bosnia vs Qatar,Likely,Bosnia,Qatar,0.339,0.432,0.23,0.017,1.589,1.573,-42
+Czechia vs Mexico,Likely,Mexico,Czechia,0.727,0.203,0.07,1.182,0.216,-0.966,222
+South Africa vs South Korea,Likely,South Korea,South Africa,0.623,0.249,0.128,0.869,0.497,-0.372,159
+Scotland vs Brazil,Heavy Fave,Brazil,Scotland,0.861,0.124,0.014,0.861,-0.253,-1.114,336
+Morocco vs Haiti,Heavy Fave,Morocco,Haiti,0.838,0.141,0.022,0.838,-0.156,-0.994,310
+Turkey vs United States,Contested,United States,Turkey,0.664,0.232,0.104,1.658,-0.073,-1.731,183
+Paraguay vs Australia,Contested,Australia,Paraguay,0.507,0.299,0.194,1.029,0.195,-0.834,92
+Ecuador vs Germany,Likely,Germany,Ecuador,0.611,0.255,0.135,0.832,0.528,-0.305,152
+Curacao vs Ivory Coast,Heavy Fave,Ivory Coast,Curacao,0.584,0.266,0.15,0.584,0.593,0.009,137
+Tunisia vs Netherlands,Likely,Netherlands,Tunisia,0.844,0.136,0.019,1.533,-0.183,-1.716,317
+Japan vs Sweden,Contested,Japan,Sweden,0.595,0.261,0.144,1.38,0.045,-1.335,143
+Uruguay vs Spain,Contested,Spain,Uruguay,0.507,0.299,0.194,1.029,0.195,-0.834,92
+Cape Verde vs Saudi Arabia,Contested,Saudi Arabia,Cape Verde,0.42,0.347,0.234,0.678,0.388,-0.29,33
+New Zealand vs Belgium,Heavy Fave,Belgium,New Zealand,0.922,0.075,0.002,0.922,-0.548,-1.47,435
+Egypt vs Iran,Contested,Iran,Egypt,0.472,0.316,0.212,0.889,0.262,-0.626,70
+Norway vs France,Likely,France,Norway,0.899,0.096,0.005,1.696,-0.425,-2.122,389
+Senegal vs Iraq,Likely,Senegal,Iraq,0.75,0.192,0.059,1.249,0.149,-1.099,237
+Jordan vs Argentina,Heavy Fave,Argentina,Jordan,0.959,0.041,0.0,0.959,-0.753,-1.712,547
+Algeria vs Austria,Contested,Austria,Algeria,0.221,0.689,0.09,-0.118,1.758,1.875,-198
+Panama vs England,Heavy Fave,England,Panama,0.856,0.128,0.016,0.856,-0.231,-1.088,330
+Croatia vs Ghana,Likely,Croatia,Ghana,0.875,0.114,0.01,1.626,-0.315,-1.942,354
+Colombia vs Portugal,Contested,Portugal,Colombia,0.429,0.341,0.231,0.715,0.362,-0.353,40
+DR Congo vs Uzbekistan,Contested,DR Congo,Uzbekistan,0.434,0.337,0.229,0.737,0.348,-0.389,44
